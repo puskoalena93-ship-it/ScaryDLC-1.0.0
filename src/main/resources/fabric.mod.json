@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "scarydlc",
+  "version": "1.0.0",
+  "name": "ScaryDLC",
+  "description": "New Era",
+  "authors": ["SwipMC"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.scarydlc.ScaryDLC"]
+  },
+  "mixins": ["scarydlc.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
